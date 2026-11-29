@@ -4,25 +4,6 @@
   "data": [
     {
       "schema_version": "1.0.0",
-      "id": "sala_imersiva",
-      "name": "Sala imersiva",
-      "tagline": "Sala pronta para soltar, visor das cinco telas e render da fita",
-      "version": "1.7.1",
-      "type": "add-on",
-      "maintainer": "LInA - Projeto ITA",
-      "license": [
-        "SPDX:GPL-3.0-or-later"
-      ],
-      "blender_version_min": "5.2.0",
-      "permissions": {
-        "files": "Grava as imagens das cinco c\u00e2meras que o visor junta"
-      },
-      "archive_url": "./sala_imersiva-1.7.1.zip",
-      "archive_size": 166532,
-      "archive_hash": "sha256:b311b5636c6e45a899dff76ac8f0067edcf39032607b6f92eb7e848ed7bfa886"
-    },
-    {
-      "schema_version": "1.0.0",
       "id": "nuvens_lina",
       "name": "Nuvens do LInA",
       "tagline": "Modo leve: nuvens de pontos leves na janela, sem mudar o render",
@@ -36,6 +17,25 @@
       "archive_url": "./nuvens_lina-2.2.0.zip",
       "archive_size": 67757,
       "archive_hash": "sha256:abd736c653f6ba38c2f5e0f853f698951884cdb2c1bff9d34728b70e84c9149d"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sala_imersiva",
+      "name": "Sala imersiva",
+      "tagline": "Sala pronta para soltar, visor das cinco telas e render da fita",
+      "version": "1.8.0",
+      "type": "add-on",
+      "maintainer": "LInA - Projeto ITA",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "5.2.0",
+      "permissions": {
+        "files": "Grava as imagens das cinco c\u00e2meras que o visor junta"
+      },
+      "archive_url": "./sala_imersiva-1.8.0.zip",
+      "archive_size": 170773,
+      "archive_hash": "sha256:347e02c80ee91e22c8825ca0912e4be71bc90141675bad75276c11fdd30925f8"
     }
   ]
 }
