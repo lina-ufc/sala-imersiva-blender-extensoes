@@ -4,6 +4,22 @@
   "data": [
     {
       "schema_version": "1.0.0",
+      "id": "nuvens_lina",
+      "name": "Nuvens do LInA",
+      "tagline": "Modo leve: nuvens de pontos leves na janela, sem mudar o render",
+      "version": "2.8.0",
+      "type": "add-on",
+      "maintainer": "LInA - Projeto ITA",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "5.2.0",
+      "archive_url": "./nuvens_lina-2.8.0.zip",
+      "archive_size": 113797,
+      "archive_hash": "sha256:009d0c1163b32157142808eaf9f337f795b9b91ee7cbf707474222e2cf9912e5"
+    },
+    {
+      "schema_version": "1.0.0",
       "id": "sala_imersiva",
       "name": "Sala imersiva",
       "tagline": "Sala pronta para soltar, visor das cinco telas e render da fita",
@@ -20,22 +36,6 @@
       "archive_url": "./sala_imersiva-1.10.0.zip",
       "archive_size": 186597,
       "archive_hash": "sha256:5b1f0ac9f9a626236db8e5037b39c773daf8ca2422a7f8d10a3cd09a481b92cc"
-    },
-    {
-      "schema_version": "1.0.0",
-      "id": "nuvens_lina",
-      "name": "Nuvens do LInA",
-      "tagline": "Modo leve: nuvens de pontos leves na janela, sem mudar o render",
-      "version": "2.7.0",
-      "type": "add-on",
-      "maintainer": "LInA - Projeto ITA",
-      "license": [
-        "SPDX:GPL-3.0-or-later"
-      ],
-      "blender_version_min": "5.2.0",
-      "archive_url": "./nuvens_lina-2.7.0.zip",
-      "archive_size": 110654,
-      "archive_hash": "sha256:b0ecbea6ed3c366569536af5818cdf09e88d903714c4b9a20e0f5ebf3eeffe1b"
     }
   ]
 }
