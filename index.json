@@ -26,16 +26,16 @@
       "id": "nuvens_lina",
       "name": "Nuvens do LInA",
       "tagline": "Modo leve: nuvens de pontos leves na janela, sem mudar o render",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "type": "add-on",
       "maintainer": "LInA - Projeto ITA",
       "license": [
         "SPDX:GPL-3.0-or-later"
       ],
       "blender_version_min": "5.2.0",
-      "archive_url": "./nuvens_lina-2.6.0.zip",
-      "archive_size": 109527,
-      "archive_hash": "sha256:2db79a06c81a11cc3f70d64f51eb081930a04d0cfd2caf48e374e7670f9a4b65"
+      "archive_url": "./nuvens_lina-2.7.0.zip",
+      "archive_size": 110654,
+      "archive_hash": "sha256:b0ecbea6ed3c366569536af5818cdf09e88d903714c4b9a20e0f5ebf3eeffe1b"
     }
   ]
 }
