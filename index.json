@@ -23,7 +23,7 @@
       "id": "sala_imersiva",
       "name": "Sala imersiva",
       "tagline": "Sala pronta para soltar, visor das cinco telas e render da fita",
-      "version": "1.11.0",
+      "version": "1.11.1",
       "type": "add-on",
       "maintainer": "LInA - Projeto ITA",
       "license": [
@@ -33,9 +33,9 @@
       "permissions": {
         "files": "Grava as imagens das C\u00e2meras A a E que o visor junta"
       },
-      "archive_url": "./sala_imersiva-1.11.0.zip",
-      "archive_size": 180160,
-      "archive_hash": "sha256:2b39bda2c8c497fd7b252858109412018d6deea9eca6e620a57631c1d9369781"
+      "archive_url": "./sala_imersiva-1.11.1.zip",
+      "archive_size": 180155,
+      "archive_hash": "sha256:40b12e492e8e419da82cd417f49e8fe81e5474114732e705c5ef8886ac40f2fd"
     }
   ]
 }
